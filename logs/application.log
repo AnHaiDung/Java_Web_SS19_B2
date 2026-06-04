@@ -1,0 +1,37 @@
+2026-06-04T20:07:03.880+07:00  INFO 18856 --- [SS19_B2] [Test worker] c.demo.ss19_b2.Ss19B2ApplicationTests    : Starting Ss19B2ApplicationTests using Java 17.0.12 with PID 18856 (started by Admin in C:\java_service\SS19_B2)
+2026-06-04T20:07:03.888+07:00  INFO 18856 --- [SS19_B2] [Test worker] c.demo.ss19_b2.Ss19B2ApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-06-04T20:07:04.840+07:00  INFO 18856 --- [SS19_B2] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-04T20:07:04.881+07:00  INFO 18856 --- [SS19_B2] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 0 JPA repository interfaces.
+2026-06-04T20:07:05.490+07:00  INFO 18856 --- [SS19_B2] [Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-04T20:07:05.681+07:00  INFO 18856 --- [SS19_B2] [Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-04T20:07:06.576+07:00  INFO 18856 --- [SS19_B2] [Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-04T20:07:06.622+07:00  INFO 18856 --- [SS19_B2] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-04T20:07:07.197+07:00  INFO 18856 --- [SS19_B2] [Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7ea039b4
+2026-06-04T20:07:07.202+07:00  INFO 18856 --- [SS19_B2] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-04T20:07:07.281+07:00  WARN 18856 --- [SS19_B2] [Test worker] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-04T20:07:07.308+07:00  INFO 18856 --- [SS19_B2] [Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss19_b2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: ss19_b2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-04T20:07:08.054+07:00  INFO 18856 --- [SS19_B2] [Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-04T20:07:08.066+07:00  INFO 18856 --- [SS19_B2] [Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-04T20:07:08.203+07:00  WARN 18856 --- [SS19_B2] [Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-04T20:07:08.783+07:00  WARN 18856 --- [SS19_B2] [Test worker] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 7ab260c1-6192-4491-9164-14431ada5b19
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-04T20:07:08.854+07:00  INFO 18856 --- [SS19_B2] [Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-04T20:07:09.178+07:00  INFO 18856 --- [SS19_B2] [Test worker] c.demo.ss19_b2.Ss19B2ApplicationTests    : Started Ss19B2ApplicationTests in 5.764 seconds (process running for 7.65)
+2026-06-04T20:07:09.890+07:00  INFO 18856 --- [SS19_B2] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-04T20:07:09.892+07:00  INFO 18856 --- [SS19_B2] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-04T20:07:09.904+07:00  INFO 18856 --- [SS19_B2] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
